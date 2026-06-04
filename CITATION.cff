@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and archived repository DOI when available."
+title: "Code for: An MTOR-informed transcriptomic readout identifies spatially organized aggressive programs in glioblastoma"
+version: 1.0.0
+date-released: 2026-06-04
+authors:
+  - family-names: Sheng
+    given-names: Zichen
+  - family-names: Zeng
+    given-names: Qinglin
+  - family-names: Wei
+    given-names: Mingze
+  - family-names: Lei
+    given-names: Kunjian
+  - family-names: Zhu
+    given-names: Xingen
+# Zenodo DOI to be added after archival.

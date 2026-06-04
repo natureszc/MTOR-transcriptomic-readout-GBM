@@ -1,0 +1,11 @@
+dataset_id	data_type	expected_input_file	source_url_or_accession	required_for_script	notes
+GSE131928	single_cell	malignant_cells_seurat_or_expression.tsv	GSE131928	02_single_cell_MTOR_rank_contrast.R	Local malignant-cell object or expression matrix required.
+GSE237183_GSM7596589	spatial_transcriptomics	visium_spot_expression.tsv; spatial_coordinates.tsv	GSE237183/GSM7596589	04_spatial_readout_mapping.R	Use processed spot expression and coordinates.
+GSE84465	external_single_cell	external_expression.tsv; cell_annotation.tsv	GSE84465	06_external_single_cell_recovery.R	Annotation should include malignant/non-malignant labels when available.
+CGGA325	bulk_transcriptomics	bulk_expression.tsv; clinical_survival.tsv	CGGA325	05_bulk_CGGA_patient_level_analysis.R	Clinical table should contain sample_id, time, and event columns.
+CGGA693	bulk_transcriptomics	bulk_expression.tsv; clinical_survival.tsv	CGGA693	05_bulk_CGGA_patient_level_analysis.R	Clinical table should contain sample_id, time, and event columns.
+CMap_LINCS	perturbation_context	cmap_lincs_summary.tsv	CMap/LINCS	07_perturbation_dependency_context.R	Pre-summarized table only; no database query is performed.
+DepMap	dependency_context	depmap_summary.tsv	DepMap	07_perturbation_dependency_context.R	Pre-summarized dependency table.
+CellMinerCDB_GDSC	drug_sensitivity_context	drug_sensitivity_summary.tsv	CellMinerCDB/GDSC	07_perturbation_dependency_context.R	Pre-summarized compatibility table.
+DrugComb_SynergyFinder	combination_context	combination_summary.tsv	DrugComb/SynergyFinder	07_perturbation_dependency_context.R	Pre-summarized combination/synergy table.
+U251	representative_assays	u251_assay_summary.tsv	Local processed assay summaries	08_U251_summary_statistics.R	Summary-level phenotypic assay data only.
