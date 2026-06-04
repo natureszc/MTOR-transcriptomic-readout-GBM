@@ -22,27 +22,27 @@ Public repository URL provided by the user. Initial repository content was pushe
 
 ## 5. Release Tag
 
-`v1.0.0`
+Latest release: `v1.0.1 - Zenodo archival release`
 
 ## 6. Release URL
 
-`https://github.com/natureszc/MTOR-transcriptomic-readout-GBM/releases/tag/v1.0.0`
+`https://github.com/natureszc/MTOR-transcriptomic-readout-GBM/releases/tag/v1.0.1`
 
 ## 7. Zenodo Status
 
-Not yet enabled from this session. Next step requires user login to Zenodo and authorization of GitHub repository archiving.
+Enabled and archived externally by the user.
 
 ## 8. Zenodo DOI Status
 
-No DOI has been generated. No DOI was invented or inserted.
+Generated DOI: `10.5281/zenodo.20535294`
 
 ## 9. Zenodo Record URL
 
-Pending. No Zenodo record URL exists yet.
+`https://doi.org/10.5281/zenodo.20535294`
 
 ## 10. Files Backfilled
 
-GitHub URL was backfilled into `README.md`, `CITATION.cff`, `docs/BMC_Genomics_code_availability_statement.md`, `CODE_RELEASE_REPORT.md`, and this report. Zenodo DOI has not been inserted because no DOI exists yet.
+GitHub URL and Zenodo DOI were backfilled into `README.md`, `CITATION.cff`, `docs/BMC_Genomics_code_availability_statement.md`, `CODE_RELEASE_REPORT.md`, and this report.
 
 ## 11. Completed Pre-Release Checks
 
@@ -55,6 +55,8 @@ GitHub URL was backfilled into `README.md`, `CITATION.cff`, `docs/BMC_Genomics_c
 - Initial `git push -u origin main` succeeded after GitHub CLI authentication was completed by the user.
 - GitHub URL backfill commit pushed: `75c1391 Update GitHub repository URL in release documentation`.
 - GitHub release `v1.0.0` created successfully.
+- Latest GitHub release reported by user: `v1.0.1 - Zenodo archival release`.
+- Zenodo DOI reported by user: `10.5281/zenodo.20535294`.
 
 ## 12. Safety Scan Conclusion
 
@@ -66,25 +68,17 @@ GitHub URL was backfilled into `README.md`, `CITATION.cff`, `docs/BMC_Genomics_c
 
 ## 13. Still Required Manual Steps
 
-Log into Zenodo and enable GitHub archiving for `natureszc/MTOR-transcriptomic-readout-GBM`:
-
-1. Open `https://zenodo.org/`.
-2. Go to Account -> GitHub.
-3. Authorize Zenodo to access GitHub if not already authorized.
-4. Enable archiving for `natureszc/MTOR-transcriptomic-readout-GBM`.
-5. Confirm that GitHub release `v1.0.0` is captured by Zenodo. If it is not captured automatically, edit or recreate the release after enabling archiving.
-6. Copy the Zenodo DOI and record URL.
-7. Send the DOI and record URL back to Codex, or manually update `README.md`, `CITATION.cff`, `docs/BMC_Genomics_code_availability_statement.md`, and this report.
+No remaining Zenodo setup step is required for manuscript text, because the DOI has been generated. If desired, verify that the Zenodo record metadata matches the final authors, title, and release tag `v1.0.1`.
 
 ## 14. Recommended Code Availability Statement
 
-GitHub-only statement while Zenodo DOI is pending:
+GitHub-only statement:
 
 `Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM.`
 
 After GitHub and Zenodo:
 
-`Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM and archived in Zenodo under DOI: <REAL_DOI>.`
+`Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM and archived in Zenodo under DOI: 10.5281/zenodo.20535294.`
 
 ## 15. Final Git Status
 

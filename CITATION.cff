@@ -1,9 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated manuscript and archived repository DOI when available."
 title: "Code for: An MTOR-informed transcriptomic readout identifies spatially organized aggressive programs in glioblastoma"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-06-04
 repository-code: "https://github.com/natureszc/MTOR-transcriptomic-readout-GBM"
+doi: "10.5281/zenodo.20535294"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20535294"
+    description: "Zenodo archived code release"
 authors:
   - family-names: Sheng
     given-names: Zichen
@@ -15,4 +20,3 @@ authors:
     given-names: Kunjian
   - family-names: Zhu
     given-names: Xingen
-# Zenodo DOI to be added after archival.

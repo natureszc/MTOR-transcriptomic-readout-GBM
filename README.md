@@ -1,5 +1,7 @@
 # MTOR-informed transcriptomic readout identifies spatially organized aggressive programs in glioblastoma
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20535294.svg)](https://doi.org/10.5281/zenodo.20535294)
+
 This repository contains code and documentation supporting the manuscript "An MTOR-informed transcriptomic readout identifies spatially organized aggressive programs in glioblastoma".
 
 ## Repository Scope
@@ -55,7 +57,7 @@ The associated manuscript is under consideration. Please cite the manuscript and
 
 Repository: https://github.com/natureszc/MTOR-transcriptomic-readout-GBM
 
-Zenodo DOI: to be added after archival.
+Zenodo DOI: 10.5281/zenodo.20535294
 
 ## License
 
