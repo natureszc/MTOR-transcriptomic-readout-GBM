@@ -53,6 +53,10 @@ Because the original data are large and some external resources have access or l
 
 The associated manuscript is under consideration. Please cite the manuscript and the archived repository DOI once a Zenodo or equivalent archive is available.
 
+Repository: https://github.com/natureszc/MTOR-transcriptomic-readout-GBM
+
+Zenodo DOI: to be added after archival.
+
 ## License
 
 This repository is released under the MIT License.

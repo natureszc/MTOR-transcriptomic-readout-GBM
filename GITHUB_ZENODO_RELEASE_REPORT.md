@@ -6,19 +6,23 @@
 
 ## 2. GitHub Repository URL
 
-Pending. Automated repository creation is blocked because the local `gh` CLI is not installed and the available GitHub connector tools in this session do not expose a create-repository operation.
+`https://github.com/natureszc/MTOR-transcriptomic-readout-GBM`
+
+Remote configured locally as:
+
+`https://github.com/natureszc/MTOR-transcriptomic-readout-GBM.git`
 
 ## 3. GitHub Visibility
 
-Pending. Intended visibility: public.
+Public repository URL provided by the user. Initial repository content was pushed successfully after GitHub CLI authentication was completed.
 
 ## 4. Default Branch
 
-Pending remote publication. Intended default branch: `main`.
+`main`
 
 ## 5. Release Tag
 
-Pending. Intended tag: `v1.0.0`.
+Pending creation. Intended tag: `v1.0.0`.
 
 ## 6. Release URL
 
@@ -38,7 +42,7 @@ Pending.
 
 ## 10. Files Backfilled
 
-No GitHub URL or DOI was backfilled because no real URL or DOI is available yet.
+GitHub URL backfill is in progress for `README.md`, `CITATION.cff`, `docs/BMC_Genomics_code_availability_statement.md`, `CODE_RELEASE_REPORT.md`, and this report. Zenodo DOI has not been inserted because no DOI exists yet.
 
 ## 11. Completed Pre-Release Checks
 
@@ -46,8 +50,9 @@ No GitHub URL or DOI was backfilled because no real URL or DOI is available yet.
 - Confirmed `signatures/MTOR_51_gene_panel.csv` exists.
 - Ran `Rscript scripts/99_session_info.R`; generated `session_info/R_sessionInfo.txt`, which is ignored by git.
 - Parsed all `scripts/*.R` successfully.
-- Checked current git status; repository has no commits yet and files are untracked.
-- Confirmed no git remote is currently configured.
+- Created initial local commit: `05affdd Initial code release for MTOR-informed transcriptomic readout manuscript`.
+- Configured `origin` as `https://github.com/natureszc/MTOR-transcriptomic-readout-GBM.git`.
+- Initial `git push -u origin main` succeeded after GitHub CLI authentication was completed by the user.
 
 ## 12. Safety Scan Conclusion
 
@@ -59,37 +64,24 @@ No GitHub URL or DOI was backfilled because no real URL or DOI is available yet.
 
 ## 13. Still Required Manual Steps
 
-Because automated GitHub repository creation is unavailable in this session, create the empty public repository manually:
-
-1. Open `https://github.com/new`.
-2. Repository name: `MTOR-transcriptomic-readout-GBM`.
-3. Description: `Code supporting the manuscript "An MTOR-informed transcriptomic readout identifies spatially organized aggressive programs in glioblastoma"`.
-4. Visibility: public.
-5. Do not initialize with README, LICENSE, or `.gitignore`.
-6. After creation, provide the real repository URL to Codex, or install and authenticate GitHub CLI with `gh auth login`.
-
-After the repository exists, run or let Codex run:
-
-```bash
-git remote add origin <REAL_GITHUB_REPO_URL>
-git add .
-git commit -m "Initial code release for MTOR-informed transcriptomic readout manuscript"
-git branch -M main
-git push -u origin main
-```
-
-Then create release `v1.0.0`, enable Zenodo GitHub integration, and copy the resulting DOI back into the repository documentation.
+After GitHub release creation, log into Zenodo and enable GitHub archiving for `natureszc/MTOR-transcriptomic-readout-GBM`. Copy the generated DOI back into the repository documentation once it exists.
 
 ## 14. Recommended Code Availability Statement
 
-Pending GitHub URL and Zenodo DOI. After GitHub only:
+GitHub-only statement while Zenodo DOI is pending:
 
-`Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at <REAL_GITHUB_URL>.`
+`Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM.`
 
 After GitHub and Zenodo:
 
-`Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at <REAL_GITHUB_URL> and archived in Zenodo under DOI: <REAL_DOI>.`
+`Code supporting the MTOR-informed readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM and archived in Zenodo under DOI: <REAL_DOI>.`
 
 ## 15. Final Git Status
 
-Pending. A fresh `git status` should be recorded after manual GitHub repository creation and push.
+Current status after GitHub URL backfill should be refreshed after the release step. Latest known state:
+
+```text
+05affdd (HEAD -> main) Initial code release for MTOR-informed transcriptomic readout manuscript
+origin https://github.com/natureszc/MTOR-transcriptomic-readout-GBM.git
+Ignored: session_info/R_sessionInfo.txt
+```

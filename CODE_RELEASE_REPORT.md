@@ -18,7 +18,7 @@ Scripts `02` through `08` are wrappers/skeletons that require user-prepared proc
 
 ## Items Requiring Manual Confirmation
 
-- Confirm the final GitHub URL and update the README and manuscript statement.
+- GitHub repository URL: `https://github.com/natureszc/MTOR-transcriptomic-readout-GBM`.
 - Archive the repository in Zenodo and add the DOI after it exists.
 - Confirm that `signatures/MTOR_51_gene_panel.csv` matches the final Additional file 2 panel.
 - Add a release `session_info/R_sessionInfo.txt` if desired.
@@ -33,5 +33,5 @@ The release files were written without private credentials, API tokens, patient-
 1. Review `signatures/MTOR_51_gene_panel.csv` against the final manuscript supplement.
 2. Run `Rscript scripts/00_setup.R` and `Rscript scripts/99_session_info.R`.
 3. Commit the repository locally.
-4. Create a public GitHub repository and push the local repository.
+4. Create a public GitHub release.
 5. Archive the GitHub release in Zenodo and add the DOI to the manuscript Code availability statement.

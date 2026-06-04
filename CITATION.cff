@@ -3,6 +3,7 @@ message: "If you use this code, please cite the associated manuscript and archiv
 title: "Code for: An MTOR-informed transcriptomic readout identifies spatially organized aggressive programs in glioblastoma"
 version: 1.0.0
 date-released: 2026-06-04
+repository-code: "https://github.com/natureszc/MTOR-transcriptomic-readout-GBM"
 authors:
   - family-names: Sheng
     given-names: Zichen

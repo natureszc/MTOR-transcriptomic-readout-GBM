@@ -2,11 +2,11 @@
 
 ## Version A: GitHub public, not archived in Zenodo
 
-"The code supporting the core readout scoring, robustness analyses, and summary workflows is available at [GitHub URL]."
+"The code supporting the core readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM."
 
 ## Version B: GitHub and Zenodo DOI archived
 
-"The code supporting the core readout scoring, robustness analyses, and summary workflows is available at [GitHub URL] and archived in Zenodo under DOI: [DOI]."
+"The code supporting the core readout scoring, robustness analyses, and summary workflows is available at https://github.com/natureszc/MTOR-transcriptomic-readout-GBM and archived in Zenodo under DOI: [DOI]."
 
 ## Version C: Not public at submission, planned before acceptance
 
